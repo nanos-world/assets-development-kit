@@ -1,5 +1,23 @@
-Build
-DerivedDataCache
-Intermediate
-Saved
-Binaries
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.pdb
+.vs/
+.vscode/
+.idea/
+*.sln
+*.code-workspace
+.vsconfig
+
+# Each user's local Content folders
+Content/Developers/
+Content/Collections/
+
+# Only the plugins listed here are tracked, so local plugins are never committed by accident
+Plugins/*
+!Plugins/NanosWorldADK/
+
+# Asset Packs made as plugins
+!Plugins/AssetPacks/
