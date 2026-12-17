@@ -2,7 +2,7 @@
 	"FileVersion": 3,
 	"EngineAssociation": "5.7",
 	"Category": "",
-	"Description": "",
+	"Description": "nanos world Assets Development Kit",
 	"Plugins": [
 		{
 			"Name": "Water",
