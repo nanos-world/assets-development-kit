@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "nanos world ADK",
+	"Description": "Official nanos world tools: cook Asset Packs and play them in nanos world",
+	"Category": "nanos world",
+	"CreatedBy": "Go Horse Studios",
+	"CreatedByURL": "https://nanos-world.com",
+	"DocsURL": "https://docs.nanos-world.com/docs/next/assets-modding/creating-assets/adk-assets-development-kit",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "NanosWorldADKEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [ "Win64" ]
+		}
+	]
+}
