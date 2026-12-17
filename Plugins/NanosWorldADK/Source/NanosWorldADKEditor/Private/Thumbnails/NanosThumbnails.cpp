@@ -150,13 +150,16 @@ static ENanosThumbnailResult Render(const FNanosPackAsset& Asset, const FString&
 	Capture->ShowOnlyActors.Add(Actor);
 
 	// Set through ShowFlagSettings, as registering the capture resets ShowFlags to its defaults
+	TArray<FEngineShowFlagsSetting> ShowFlagSettings;
 	for (const TCHAR* Flag : { TEXT("TemporalAA"), TEXT("MotionBlur") })
 	{
 		FEngineShowFlagsSetting Setting;
 		Setting.ShowFlagName = Flag;
 		Setting.Enabled = false;
-		Capture->ShowFlagSettings.Add(Setting);
+		ShowFlagSettings.Add(Setting);
 	}
+
+	Capture->SetShowFlagSettings(ShowFlagSettings);
 
 	// Lumen (the project's GI and reflections, which also bring the sky light) builds up over frames, so the capture keeps its state between captures and is warmed up below
 	Capture->bAlwaysPersistRenderingState = true;
